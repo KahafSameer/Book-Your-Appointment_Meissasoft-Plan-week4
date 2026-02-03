@@ -1,0 +1,17 @@
+/node_modules
+/slot-booking-backend/node_modules
+/slot-booking-frontend/node_modules
+/slot-booking-backend/.env
+/slot-booking-frontend/.env
+/slot-booking-backend/package-lock.json
+/slot-booking-frontend/package-lock.json
+/slot-booking-backend/package.json
+/slot-booking-frontend/package.json
+/slot-booking-backend/node_modules
+/slot-booking-frontend/node_modules
+/slot-booking-backend/.env
+/slot-booking-frontend/.env
+/slot-booking-backend/package-lock.json
+/slot-booking-frontend/package-lock.json
+/slot-booking-backend/package.json
+/slot-booking-frontend/package.json

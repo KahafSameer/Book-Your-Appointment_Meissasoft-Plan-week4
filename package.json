@@ -1,0 +1,15 @@
+{
+  "name": "booking-system-root",
+  "version": "1.0.0",
+  "description": "Root script runner for Slot Booking System",
+  "scripts": {
+    "setup": "npm install --prefix slot-booking-backend && npm install --prefix slot-booking-frontend",
+    "seed": "npm run seed --prefix slot-booking-backend",
+    "backend": "npm run dev --prefix slot-booking-backend",
+    "frontend": "npm start --prefix slot-booking-frontend",
+    "dev": "echo \"Please run 'npm run backend' and 'npm run frontend' in separate terminals.\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
